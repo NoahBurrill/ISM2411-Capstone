@@ -1,4 +1,5 @@
 ## How to Run
+Youtube Link: https://youtu.be/8NBleCWciBQ
 
 1. Download or clone this repository.
 2. Make sure Python 3 is installed.
